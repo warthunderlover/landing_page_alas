@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alas Seguros — Correduría de Seguros</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="brand">
+                <img src="logo_nar.jpeg" alt="Alas Seguros Logo" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-sub">Correduría de Seguros</span>
+                    <span class="brand-name">ALAS</span>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#contacto" class="nav-cta">Solicitar Info</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#contacto" class="nav-cta">Solicitar Info</a>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-image-wrap">
+            <img src="https://picsum.photos/1600/900?random=10" alt="Hero" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Protegiéndote desde 2021</p>
+            <h1 class="hero-title">Tu seguridad,<br><em>nuestra misión.</em></h1>
+            <p class="hero-desc">En Alas Seguros te acompañamos en cada decisión, brindándote las mejores opciones del mercado con asesoría personalizada y cercana.</p>
+            <a href="#contacto" class="btn-primary">Solicita una asesoría</a>
+        </div>
+        <div class="hero-scroll-hint">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- ===== CARDS ===== -->
+    <section class="cards-section" id="nosotros">
+        <div class="section-label">Quiénes somos</div>
+        <div class="cards-grid">
+
+            <div class="card" style="--delay: 0s">
+                <div class="card-icon">◎</div>
+                <h3 class="card-title">Objetivo</h3>
+                <p class="card-text">Ser el puente de confianza entre nuestros clientes y las aseguradoras, ofreciendo soluciones a la medida que protejan lo que más importa: tu familia, tu negocio y tu futuro.</p>
+            </div>
+
+            <div class="card card--accent" style="--delay: 0.15s">
+                <div class="card-icon">✦</div>
+                <h3 class="card-title">Misión</h3>
+                <p class="card-text">Brindar asesoría honesta, transparente y profesional en el mundo de los seguros, acompañando a cada persona en la elección del plan que mejor se adapte a sus necesidades reales.</p>
+            </div>
+
+            <div class="card" style="--delay: 0.3s">
+                <div class="card-icon">◈</div>
+                <h3 class="card-title">Nuestros Inicios</h3>
+                <p class="card-text">Fundada en 2021, Alas Seguros nació con una visión clara: democratizar el acceso a seguros de calidad. En pocos años hemos construido una comunidad de clientes que confían en nuestra palabra.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="contact-section" id="contacto">
+        <div class="contact-inner">
+
+            <div class="contact-form-wrap">
+                <div class="section-label light">Escríbenos</div>
+                <h2 class="contact-title">¿Listo para proteger<br>lo que más valoras?</h2>
+                <p class="contact-desc">Completa el formulario y uno de nuestros asesores se pondrá en contacto contigo a la brevedad.</p>
+
+                <form class="form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="apellido">Apellido</label>
+                            <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+504 0000-0000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group full">
+                        <label for="solicitud">Solicitud</label>
+                        <textarea id="solicitud" name="solicitud" rows="4" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar solicitud →</button>
+                    <p class="form-note" id="formMsg"></p>
+                </form>
+            </div>
+
+            <div class="contact-image-wrap">
+                <img src="https://picsum.photos/600/750?random=42" alt="Contacto" class="contact-img">
+                <div class="contact-img-badge">
+                    <span class="badge-num">+3 años</span>
+                    <span class="badge-text">de experiencia<br>y confianza</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col footer-brand">
+                <img src="logo.png" alt="Alas Seguros" class="footer-logo">
+                <p>© 2025 Alas Seguros.<br>Todos los derechos reservados.</p>
+            </div>
+            <div class="footer-col footer-contact">
+                <h4>Contacto</h4>
+                <p>📞 +504 9999-0000</p>
+                <p>📞 +504 8888-1111</p>
+                <p>✉️ info@alasseguros.hn</p>
+            </div>
+            <div class="footer-col footer-message">
+                <h4>Nuestro compromiso</h4>
+                <p>En Alas Seguros trabajamos cada día para que nuestros clientes tengan la tranquilidad que merecen. Tu confianza es nuestra mayor recompensa.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>Diseñado con dedicación para Correduría de Seguros Alas · 2025</span>
+        </div>
+    </footer>
+
+    <script>
+        // Hamburger menu
+        const hamburger = document.getElementById('hamburger');
+        const mobileNav = document.getElementById('mobileNav');
+        hamburger.addEventListener('click', () => {
+            mobileNav.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
+
+        // Header scroll effect
+        const header = document.querySelector('.header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // Form submission via mailto
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nombre   = document.getElementById('nombre').value;
+            const apellido = document.getElementById('apellido').value;
+            const telefono = document.getElementById('telefono').value;
+            const correo   = document.getElementById('correo').value;
+            const solicitud= document.getElementById('solicitud').value;
+
+            const subject = encodeURIComponent(`Solicitud de información - ${nombre} ${apellido}`);
+            const body = encodeURIComponent(
+                `Nombre: ${nombre} ${apellido}\n` +
+                `Teléfono: ${telefono}\n` +
+                `Correo: ${correo}\n\n` +
+                `Solicitud:\n${solicitud}`
+            );
+
+            window.location.href = `mailto:lazoemanuel29@gmail.com?subject=${subject}&body=${body}`;
+
+            const msg = document.getElementById('formMsg');
+            msg.textContent = '✓ Redirigiendo a tu cliente de correo...';
+            msg.style.color = '#e87722';
+        });
+
+        // Scroll reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.card, .contact-inner, .footer-col').forEach(el => {
+            el.classList.add('reveal');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
